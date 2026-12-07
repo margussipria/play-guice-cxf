@@ -20,7 +20,7 @@ libraryDependencies ++= Seq(
   "org.apache.cxf" % "cxf-rt-frontend-jaxws"    % CxfVersion,
   "org.apache.cxf" % "cxf-rt-transports-http"   % CxfVersion,
 
-  "eu.sipria.play" %% "play-guice-cxf_play30" % "2.0.0" /* changing() */,
+  "eu.sipria.play" %% "play-guice-cxf_play30" % "2.0.0.1" /* changing() */,
 
   "org.scalatest"           %% "scalatest"          % "3.2.20"  % Test,
   "org.scalatestplus.play"  %% "scalatestplus-play" % "7.0.2"   % Test
