@@ -17,7 +17,7 @@ def module(id: String, base: java.io.File): Project = {
 
       organization := "eu.sipria.play",
 
-      version := "2.0.0",
+      version := "2.0.0.1",
 
       scalaVersion := "2.13.18",
       crossScalaVersions := Seq("2.13.18", "3.3.9"),
